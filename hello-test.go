@@ -10,7 +10,7 @@ import (
 
 // 環境確認用のメイン関数
 func main() {
-	fmt.Println("🚀 Go Workshop 2025 - 環境確認プログラム")
+	fmt.Println("🚀 Go Workshop 2025 - 環境確認プログラム TEST")
 	fmt.Println("=" + repeatString("=", 50))
 
 	// Go言語環境の確認
